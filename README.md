@@ -1,48 +1,120 @@
-# Alex Harness
+<div align="center">
 
-Незалежний набір розширень та навичок для DeepSeek Harness Desktop на Windows.
+# ⚡ Alex Harness
+
+**Твій простір AI-розробки. Твої моделі. Твої навички.**
+
+Незалежний набір розширень для DeepSeek Harness Desktop.
+
+![Windows](https://img.shields.io/badge/Windows-x64-0078D4?style=flat-square&logo=windows&logoColor=white)
+![Preview](https://img.shields.io/badge/status-preview-E6A23C?style=flat-square)
+![Plugins](https://img.shields.io/badge/plugins-9-6759D1?style=flat-square)
+![Skills](https://img.shields.io/badge/skills-12-159570?style=flat-square)
+![Languages](https://img.shields.io/badge/languages-UA%20%7C%20EN-2463AB?style=flat-square)
+
+**[Завантажити ZIP](https://github.com/sunmeat/alex-harness/archive/refs/heads/main.zip) · [Інструкція зі встановлення](docs/install-windows.uk.md) · [Навички](skills/README.md) · [Повідомити про проблему](https://github.com/sunmeat/alex-harness/issues)**
 
 **Українська** · [English](README.en.md)
 
-> Статус: попередня збірка. Опубліковано 12 інженерних навичок і 9 адаптованих плагінів. Встановлення навичок окреме від експериментального встановлення плагінів. Повна сумісність з Windows та точне відтворення профілю автора ще не підтверджені.
+</div>
 
-## Встановлення
+---
 
-**[Покрокова інструкція для початківців (Windows, без Git)](docs/install-windows.uk.md)**
+> [!IMPORTANT]
+> Це **попередня збірка (Preview)**, не стабільний реліз. 12 навичок та 9 адаптованих плагінів опубліковано. Плагіни орієнтовані на Desktop 0.3.0-rc.2. Повне встановлення на чистій Windows ще не перевірено. Оригінальний DeepSeek Harness потрібен окремо.
 
-1. Завантажте [DeepSeek Harness](https://github.com/deepseek-ai/deepseek-harness/releases) з офіційного джерела. Цільова версія для експериментальних плагінів — 0.3.0-rc.2. Навички використовують стандартний формат SKILL.md.
-2. Запустіть застосунок один раз, налаштуйте власного провайдера та ключ API, після чого закрийте його.
-3. Встановіть [Git for Windows](https://git-scm.com/download/win) або завантажте ZIP цього репозиторію через Code → Download ZIP і розпакуйте його.
-4. Відкрийте PowerShell. Для Git виконайте:
+## ✨ Що всередині
 
-```powershell
-git clone https://github.com/sunmeat/alex-harness.git
-cd alex-harness
-```
+- 🌐 **[Українська локалізація](plugins/dsh-uk-locale)** — Інтерфейс рідною мовою.
+- 🎨 **[Брендинг і дизайн](plugins/dsh-design-system)** — Налаштування вигляду, тем і компонентів.
+- 🏠 **[Головна сторінка](plugins/dsh-home)** — Зручний центр керування.
+- 🧩 **[Менеджер навичок](plugins/dsh-skills-manager)** — Керування, імпорт і редагування навичок.
+- 🤖 **[Агенти Dots](plugins/dsh-dots)** — Інтерфейс персональних агентів.
+- 📊 **[Токени та витрати](plugins/dsh-usage)** — Локальна статистика та оцінка вартості.
+- 🔗 **[Швидкі посилання](plugins/dsh-quick-links)** — Корисні ресурси розробника.
+- 💬 **[Бібліотека промптів](plugins/dsh-prompts)** — Універсальні шаблони для роботи.
 
-Якщо обрали ZIP, відкрийте PowerShell у розпакованій папці. Перегляньте install.ps1, потім:
+Брендинг має окремий [плагін](plugins/dsh-sanya-branding). Штатний вибір моделей залишається доступним. Перелік усіх компонентів — у [каталозі плагінів](plugins/README.md).
 
-```powershell
+## 🚀 Встановлення за 5 кроків
+
+**Не потрібні Git, Codex або досвід програмування.**
+
+1. Завантажте [офіційний DeepSeek Harness Desktop](https://github.com/deepseek-ai/deepseek-harness/releases), встановіть його та запустіть хоча б один раз.
+2. [Завантажте Alex Harness ZIP](https://github.com/sunmeat/alex-harness/archive/refs/heads/main.zip). У Провіднику натисніть правою кнопкою на архів → **Видобути все**. Відкрийте папку з файлом install.ps1.
+3. Закрийте Harness. У рядку адреси Провідника введіть `powershell` і натисніть Enter. Перегляньте код скрипта, потім виконайте команди по черзі:
+
+~~~powershell
 powershell -NoProfile -ExecutionPolicy RemoteSigned -File .\install.ps1 -WhatIf
 powershell -NoProfile -ExecutionPolicy RemoteSigned -File .\install.ps1
-```
+~~~
 
-Скрипт встановлює лише опубліковані навички до $DSH_HOME/skills (типово ~/.dsh/skills), не перезаписує існуючі навички та не змінює профіль. Для одного набору: ` .\install.ps1 -Skill white-room `. Якщо Windows позначила завантажений файл як заблокований, після перевірки коду виконайте `Unblock-File .\install.ps1` і повторіть запуск.
+4. Хочете також новий інтерфейс? На **чистому тестовому профілі** встановіть штатну команду dsh через меню Desktop, перевірте `Get-Command dsh` і виконайте крок 4 [детальної інструкції](docs/install-windows.uk.md). Для плагінів використовується окремий скрипт install-plugins.ps1. Зберігайте розпаковану папку, оскільки плагіни можуть посилатися на її файли.
+5. Запустіть Harness. Налаштуйте власного провайдера і модель; якщо встановили плагіни, виберіть українську мову, якщо вона доступна. Створіть новий чат.
 
-5. Відкрийте DeepSeek Harness та новий чат. Перевірте доступні навички. Викликайте їх за назвою або описом.
-6. Для подальших оновлень виконайте git pull, перегляньте зміни і знову запустіть установник. Наявні навички залишаються без змін; оновлюйте їх вручну після порівняння. Для видалення приберіть лише папки навичок, встановлені цим скриптом.
+> [!TIP]
+> **[Детальна інструкція для початківців →](docs/install-windows.uk.md)** — що натискати, як відкрити PowerShell, що робити при помилках. Якщо Windows блокує скрипт, не вимикайте захист системи: спочатку перегляньте файл і дотримуйтесь інструкції.
 
-## Що входить
+## 🧠 12 інженерних навичок
 
-- [Каталог навичок](skills/README.md): 12 двомовних інженерних навичок: архітектура, frontend, backend, БД, мобільні застосунки, безпека, тести, продуктивність, рефакторинг та DevOps. Особисті навички автора не входять.
-- [Каталог опублікованих плагінів](plugins/README.md).
-- [Експорт конфігурації автора та підготовка плагінів](docs/export.md).
-- [Безпека](SECURITY.md).
+| Навичка | Призначення |
+|---|---|
+| [clean-architecture](skills/clean-architecture/SKILL.md) | Чиста архітектура та SOLID |
+| [web-frontend-engineering](skills/web-frontend-engineering/SKILL.md) | Архітектура frontend |
+| [backend-api-engineering](skills/backend-api-engineering/SKILL.md) | Backend та API |
+| [database-design](skills/database-design/SKILL.md) | Бази даних та міграції |
+| [mobile-app-architecture](skills/mobile-app-architecture/SKILL.md) | Мобільні застосунки |
+| [security-by-design](skills/security-by-design/SKILL.md) | Безпека за задумом |
+| [testing-quality-engineering](skills/testing-quality-engineering/SKILL.md) | Тестування та якість |
+| [performance-engineering](skills/performance-engineering/SKILL.md) | Продуктивність |
+| [safe-refactoring](skills/safe-refactoring/SKILL.md) | Безпечний рефакторинг |
+| [devops-release-engineering](skills/devops-release-engineering/SKILL.md) | DevOps та релізи |
+| [white-room](skills/white-room/SKILL.md) | Проєктування MVP |
+| [project-review](skills/project-review/SKILL.md) | Рев’ю коду |
 
-Дев'ять плагінів можна випробувати на чистому тестовому профілі за [покроковою інструкцією](docs/install-windows.uk.md#4-додайте-інтерфейс-alex-harness-експериментально). Для них потрібен штатний CLI dsh та окремий скрипт install-plugins.ps1. Альтернативний вибір моделей і Loki Runtime не включені; використовується штатний вибір моделей. Профіль, облікові записи та ключі автора не переносяться. [Результати перевірки та обмеження](REVIEW.md).
+Спробуйте у чаті: **«Застосуй clean-architecture до мого проєкту. Спочатку проаналізуй модулі та залежності»**.
 
-## Важливо
+Встановлення окремої навички: ` .\install.ps1 -Skill white-room `. Наявні навички не перезаписуються. Особисті навички автора не включені.
 
-Проєкт не є офіційним продуктом DeepSeek. Він не містить EXE, ключів API, історії чатів або платної підписки. Вартість моделей визначає ваш провайдер. Не надавайте агенту повний доступ без потреби. Встановлюйте лише перевірені плагіни, адже вони виконують код на вашому комп'ютері.
+## 🔒 Безпека та приватність
 
-Документація upstream: [встановлення плагінів](https://github.com/deepseek-ai/deepseek-harness/blob/master/docs/user/develop/basic/publish.md), [навички](https://github.com/deepseek-ai/deepseek-harness/blob/master/docs/subsystems/skills.md).
+- Використовуйте власні ключі API, введені в штатному інтерфейсі. Ключі не входять до набору.
+- Історія чатів, приватні налаштування, облікові записи та журнал витрат автора не переносяться.
+- Не публікуйте весь каталог .dsh. Перевіряйте код плагінів і надавайте агентам лише потрібні дозволи.
+- Моделі оплачуються за тарифами вашого провайдера; розширення не надають платну підписку.
+
+[Політика безпеки](SECURITY.md) · [Звіт про перевірку секретів](docs/security-review.md)
+
+## 🛠️ Стан проєкту
+
+| Компонент | Стан |
+|---|---|
+| Інженерні навички | 12 опубліковано |
+| Плагіни | 9 опубліковано, Preview |
+| Синтаксичні перевірки | 39 JavaScript, 168 JSON — успішно |
+| Автономні тестові скрипти | 17 із 19 пройшли |
+| Встановлення на чистій Windows | Ще не перевірено |
+
+Відомі обмеження: тест DI для Dots потребує Cordis; тест життєвого циклу Home перевищив ліміт часу. Альтернативний вибір моделей і Loki Runtime не включені. Інсталятор плагінів не має автоматичного відкату часткової установки. Деталі — [REVIEW.md](REVIEW.md).
+
+## 📚 Документація
+
+| Посилання | Що там |
+|---|---|
+| [Встановлення](docs/install-windows.uk.md) | Покрокова інструкція Windows |
+| [Плагіни](plugins/README.md) | Склад розширень |
+| [Навички](skills/README.md) | Повний каталог |
+| [Експорт](docs/export.md) | Перенесення власних плагінів |
+| [Дорожня карта](docs/roadmap.md) | Пріоритети наступних релізів |
+
+Знайшли помилку? Створіть [Issue](https://github.com/sunmeat/alex-harness/issues). Вкажіть версію Harness, Windows і кроки відтворення, без ключів та приватних логів.
+
+---
+
+<div align="center">
+
+**Alex Harness** · [sunmeat.dev](https://sunmeat.dev/) · [GitHub](https://github.com/sunmeat)
+
+Незалежний проєкт спільноти, не офіційний продукт DeepSeek. Перед повторним розповсюдженням коду перевіряйте права та ліцензії відповідних компонентів.
+
+</div>
