@@ -1,0 +1,7 @@
+# Alex Harness plugin preview — maintainer review
+
+Nine adapted modules from the supplied export. Personal links replaced with public developer resources, default personal greeting removed, private prompt seeds removed, branding priority and hidden usage widgets preserved. No local skills, profile, account credentials, chat databases, runtime binaries or usage ledger included. The incomplete model selector and separate Loki runtime are excluded; native model selection remains in use. Dependencies and assets filtered out by the original exporter are not restored. This is not an exact reproduction of the original live profile.
+
+Validation: 39 JavaScript files and 168 JSON files initially passed syntax checks. Of 19 standalone test scripts, 17 passed after updating the public link fixture and adding three generic engineering prompt seeds. The Dots DI test requires the absent Cordis development dependency; Home DI lifecycle exceeded the six-second test limit. Desktop/Windows and the PowerShell installer were not executed. No claim of production readiness or complete secret scanning is made; manually review code, rights and data before publishing. Test on a clean Windows profile, not the maintainer's working installation.
+
+The installer uses the Desktop-provided dsh CLI and links the package directories. Keep them in place. Existing @local packages cause it to stop. It backs up profile manifests locally but does not automatically roll back a partial install; remove newly added packages with the official CLI. Do not distribute local backup files.

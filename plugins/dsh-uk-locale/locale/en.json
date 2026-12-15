@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "Ukrainian language pack",
+    "description": "Adds Ukrainian (uk) to the interface language list and translates DSH UI dictionaries.",
+    "detail": "docs/DETAIL.md"
+  }
+}

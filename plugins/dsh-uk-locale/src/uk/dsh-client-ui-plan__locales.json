@@ -1,0 +1,18 @@
+{
+  "chip.label": "План",
+  "preview.title": "План",
+  "preview.document": "План · Markdown",
+  "preview.action": "Відкрити",
+  "preview.open": "Відкрити план у бічній панелі",
+  "preview.full": "Переглянути повний план",
+  "preview.openNamed": "Відкрити план: {title}",
+  "preview.loading": "Завантаження плану…",
+  "preview.failed": "Не вдалося завантажити план",
+  "preview.invalidAddress": "Недійсна адреса плану",
+  "preview.notFound": "Цей план не знайдено",
+  "preview.unavailable": "Перегляд плану недоступний",
+  "preview.expired": "Термін дії цього тимчасового перегляду плану минув. Відкрийте його знову з картки очікуваного перегляду.",
+  "chip.on.aria": "Режим плану ввімкнено, натисніть, щоб вимкнути",
+  "chip.on.title": "Режим плану ввімкнено — натисніть, щоб вимкнути (/plan off)",
+  "chip.exitFailed": "Не вдалося вийти з режиму плану"
+}

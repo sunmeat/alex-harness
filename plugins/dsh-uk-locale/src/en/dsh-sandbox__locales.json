@@ -1,0 +1,6 @@
+{
+  "package": "dsh-sandbox",
+  "namespace": "sandbox",
+  "parser": "regex",
+  "en": {}
+}

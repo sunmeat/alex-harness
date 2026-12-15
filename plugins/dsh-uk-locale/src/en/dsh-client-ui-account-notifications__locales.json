@@ -1,0 +1,8 @@
+{
+  "package": "dsh-client-ui-account-notifications",
+  "namespace": "account.notifications",
+  "parser": "eval",
+  "en": {
+    "close": "Close"
+  }
+}

@@ -1,0 +1,7 @@
+{
+  "package": "@deepseek-ai/dsh-client-locale",
+  "namespace": "settings.locale",
+  "en": {
+    "language.title": "Language"
+  }
+}

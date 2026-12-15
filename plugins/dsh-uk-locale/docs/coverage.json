@@ -1,0 +1,356 @@
+{
+  "totalKeys": 3317,
+  "translated": 3317,
+  "coverage": [
+    {
+      "namespace": "account.notifications",
+      "keys": 1,
+      "translated": 1
+    },
+    {
+      "namespace": "actionCards",
+      "keys": 14,
+      "translated": 14
+    },
+    {
+      "namespace": "agent-team",
+      "keys": 30,
+      "translated": 30
+    },
+    {
+      "namespace": "approval",
+      "keys": 7,
+      "translated": 7
+    },
+    {
+      "namespace": "chat",
+      "keys": 207,
+      "translated": 207
+    },
+    {
+      "namespace": "command",
+      "keys": 22,
+      "translated": 22
+    },
+    {
+      "namespace": "common",
+      "keys": 41,
+      "translated": 41
+    },
+    {
+      "namespace": "contextMenu",
+      "keys": 2,
+      "translated": 2
+    },
+    {
+      "namespace": "conversation",
+      "keys": 390,
+      "translated": 390
+    },
+    {
+      "namespace": "cordis",
+      "keys": 51,
+      "translated": 51
+    },
+    {
+      "namespace": "cotTranslation",
+      "keys": 32,
+      "translated": 32
+    },
+    {
+      "namespace": "creationRecommendations",
+      "keys": 53,
+      "translated": 53
+    },
+    {
+      "namespace": "cuaPermissions",
+      "keys": 69,
+      "translated": 69
+    },
+    {
+      "namespace": "deepseekChatImport",
+      "keys": 31,
+      "translated": 31
+    },
+    {
+      "namespace": "deliverables",
+      "keys": 57,
+      "translated": 57
+    },
+    {
+      "namespace": "directory-browser",
+      "keys": 13,
+      "translated": 13
+    },
+    {
+      "namespace": "documentHtml",
+      "keys": 4,
+      "translated": 4
+    },
+    {
+      "namespace": "documentMarkdown",
+      "keys": 4,
+      "translated": 4
+    },
+    {
+      "namespace": "entryCustomization",
+      "keys": 7,
+      "translated": 7
+    },
+    {
+      "namespace": "feedback",
+      "keys": 20,
+      "translated": 20
+    },
+    {
+      "namespace": "fileActions",
+      "keys": 12,
+      "translated": 12
+    },
+    {
+      "namespace": "fileDrag",
+      "keys": 1,
+      "translated": 1
+    },
+    {
+      "namespace": "goal",
+      "keys": 12,
+      "translated": 12
+    },
+    {
+      "namespace": "job",
+      "keys": 38,
+      "translated": 38
+    },
+    {
+      "namespace": "messageQuotes",
+      "keys": 1,
+      "translated": 1
+    },
+    {
+      "namespace": "model",
+      "keys": 23,
+      "translated": 23
+    },
+    {
+      "namespace": "open-in-app",
+      "keys": 29,
+      "translated": 29
+    },
+    {
+      "namespace": "permission.access",
+      "keys": 17,
+      "translated": 17
+    },
+    {
+      "namespace": "plan",
+      "keys": 16,
+      "translated": 16
+    },
+    {
+      "namespace": "pluginManager",
+      "keys": 293,
+      "translated": 293
+    },
+    {
+      "namespace": "pluginMarket",
+      "keys": 89,
+      "translated": 89
+    },
+    {
+      "namespace": "pluginRecommendations",
+      "keys": 25,
+      "translated": 25
+    },
+    {
+      "namespace": "question",
+      "keys": 31,
+      "translated": 31
+    },
+    {
+      "namespace": "reference",
+      "keys": 15,
+      "translated": 15
+    },
+    {
+      "namespace": "schedule.catalog",
+      "keys": 76,
+      "translated": 76
+    },
+    {
+      "namespace": "schedule.manager",
+      "keys": 215,
+      "translated": 215
+    },
+    {
+      "namespace": "secretMask",
+      "keys": 2,
+      "translated": 2
+    },
+    {
+      "namespace": "session-log-download",
+      "keys": 14,
+      "translated": 14
+    },
+    {
+      "namespace": "settings",
+      "keys": 65,
+      "translated": 65
+    },
+    {
+      "namespace": "settings.account",
+      "keys": 93,
+      "translated": 93
+    },
+    {
+      "namespace": "settings.agentLoop",
+      "keys": 12,
+      "translated": 12
+    },
+    {
+      "namespace": "settings.agentPreset",
+      "keys": 47,
+      "translated": 47
+    },
+    {
+      "namespace": "settings.locale",
+      "keys": 1,
+      "translated": 1
+    },
+    {
+      "namespace": "settings.models",
+      "keys": 173,
+      "translated": 173
+    },
+    {
+      "namespace": "settings.permission",
+      "keys": 12,
+      "translated": 12
+    },
+    {
+      "namespace": "settings.pluginInventory",
+      "keys": 37,
+      "translated": 37
+    },
+    {
+      "namespace": "settings.plugins",
+      "keys": 5,
+      "translated": 5
+    },
+    {
+      "namespace": "settings.sessionLog",
+      "keys": 4,
+      "translated": 4
+    },
+    {
+      "namespace": "settings.shell",
+      "keys": 14,
+      "translated": 14
+    },
+    {
+      "namespace": "settings.subagent",
+      "keys": 35,
+      "translated": 35
+    },
+    {
+      "namespace": "settings.theme",
+      "keys": 25,
+      "translated": 25
+    },
+    {
+      "namespace": "settings.webSearch",
+      "keys": 44,
+      "translated": 44
+    },
+    {
+      "namespace": "shortcuts",
+      "keys": 56,
+      "translated": 56
+    },
+    {
+      "namespace": "shortcuts.layout",
+      "keys": 1,
+      "translated": 1
+    },
+    {
+      "namespace": "sidebar",
+      "keys": 10,
+      "translated": 10
+    },
+    {
+      "namespace": "sidebarBrowser",
+      "keys": 26,
+      "translated": 26
+    },
+    {
+      "namespace": "sidebarCodePreview",
+      "keys": 3,
+      "translated": 3
+    },
+    {
+      "namespace": "sidebarDocumentPreview",
+      "keys": 22,
+      "translated": 22
+    },
+    {
+      "namespace": "sidebarExcel",
+      "keys": 15,
+      "translated": 15
+    },
+    {
+      "namespace": "sidebarFiles",
+      "keys": 53,
+      "translated": 53
+    },
+    {
+      "namespace": "sidebarOffice",
+      "keys": 15,
+      "translated": 15
+    },
+    {
+      "namespace": "sidebarRight",
+      "keys": 38,
+      "translated": 38
+    },
+    {
+      "namespace": "sidebarTerminal",
+      "keys": 33,
+      "translated": 33
+    },
+    {
+      "namespace": "skill",
+      "keys": 8,
+      "translated": 8
+    },
+    {
+      "namespace": "slash.menu",
+      "keys": 9,
+      "translated": 9
+    },
+    {
+      "namespace": "subagent",
+      "keys": 47,
+      "translated": 47
+    },
+    {
+      "namespace": "trajectory",
+      "keys": 199,
+      "translated": 199
+    },
+    {
+      "namespace": "voice-input",
+      "keys": 114,
+      "translated": 114
+    },
+    {
+      "namespace": "workflowRun",
+      "keys": 18,
+      "translated": 18
+    },
+    {
+      "namespace": "workspace",
+      "keys": 119,
+      "translated": 119
+    }
+  ]
+}

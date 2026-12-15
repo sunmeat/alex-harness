@@ -1,0 +1,6 @@
+# SANYA AI Home — Host row.
+# Client-only bundle: the page reads local preferences and the existing
+# `usage`/`links` namespaces. Nothing is provided on the Host side.
+- insert:
+    - id: home
+      name: '@local/dsh-home'

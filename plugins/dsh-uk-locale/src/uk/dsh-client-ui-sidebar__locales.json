@@ -1,0 +1,12 @@
+{
+  "panels.unpinTooltip": "Відкріпити з лівої бічної панелі",
+  "panels.unpin": "Відкріпити {name} з бічної панелі",
+  "session.new": "Новий чат",
+  "session.new.label": "Новий чат",
+  "toggle.open": "Відкрити бічну панель",
+  "toggle.collapse": "Згорнути бічну панель",
+  "panels.label": "Глобальні панелі",
+  "navigation.label": "Навігація",
+  "panels.more": "Ще",
+  "version.copied": "Версію скопійовано"
+}

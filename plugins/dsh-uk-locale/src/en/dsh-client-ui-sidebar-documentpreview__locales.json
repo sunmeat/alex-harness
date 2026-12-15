@@ -1,0 +1,10 @@
+{
+  "package": "dsh-client-ui-sidebar-documentpreview",
+  "namespace": "sidebarCodePreview",
+  "parser": "eval",
+  "en": {
+    "title": "Code",
+    "copy": "Copy",
+    "copied": "Copied"
+  }
+}

@@ -1,0 +1,6 @@
+# SanyaGPT Quick Links — Host row.
+# The bundle is client-only: links are local preferences, and opening a URL is
+# the shell's job (`setWindowOpenHandler` → `shell.openExternal` for https:).
+- insert:
+    - id: quick-links
+      name: '@local/dsh-quick-links'

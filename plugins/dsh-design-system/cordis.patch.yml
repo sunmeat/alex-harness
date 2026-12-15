@@ -1,0 +1,8 @@
+# SanyaGPT Design System — Host row.
+# The bundle is client-only: it registers themes on `ctx.theme`, injects one
+# scoped stylesheet for the design variables, and adds an Appearance settings
+# section. The Host half has nothing to provide or persist, but a bundle mounts
+# one Host row for the package.
+- insert:
+    - id: sanya-design-system
+      name: '@local/dsh-design-system'

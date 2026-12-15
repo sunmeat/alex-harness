@@ -1,0 +1,22 @@
+{
+  "action.like": "Гарна відповідь",
+  "action.likeActive": "Зняти оцінку",
+  "action.dislike": "Погана відповідь",
+  "action.dislikeActive": "Зняти оцінку",
+  "dialog.title": "Надіслати відгук",
+  "dialog.categories": "Категорія відгуку",
+  "dialog.detail": "Деталі відгуку",
+  "dialog.hint": "Додайте подробиці, щоб допомогти нам стати кращими. До надсилання буде долучено журнал поточної розмови.",
+  "category.task-result": "Результат завдання",
+  "category.instruction-following": "Розуміння й виконання інструкцій",
+  "category.product-interaction": "Функції продукту та взаємодія",
+  "category.service-stability": "Стабільність і швидкість",
+  "category.resource-cost": "Використання ресурсів і вартість",
+  "category.security-privacy-permission": "Безпека, приватність і дозволи",
+  "category.other": "Інше",
+  "toast.recorded": "Дякуємо за відгук",
+  "error.conflict": "Цей відгук змінено в іншому місці; показано останній стан",
+  "error.load": "Не вдалося завантажити відгук",
+  "error.generic": "Не вдалося зберегти відгук",
+  "error.noteTooLarge": "Опис задовгий; скоротіть його й надішліть знову"
+}

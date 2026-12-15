@@ -1,0 +1,11 @@
+{
+  "package": "dsh-client-ui-sidebar-documentpreview",
+  "namespace": "documentHtml",
+  "parser": "eval",
+  "en": {
+    "title": "HTML",
+    "frame": "HTML document preview",
+    "loading": "Rendering document...",
+    "failed": "This HTML document could not be previewed."
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "package": "dsh-client-ui-sidebar-documentpreview",
+  "namespace": "documentMarkdown",
+  "parser": "eval",
+  "en": {
+    "viewer.label": "Markdown",
+    "code.copy": "Copy",
+    "code.copied": "Copied",
+    "footnotes": "Footnotes"
+  }
+}

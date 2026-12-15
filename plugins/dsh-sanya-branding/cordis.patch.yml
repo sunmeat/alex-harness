@@ -1,0 +1,6 @@
+# Personal branding bundle: one Host row so the profile knows the package.
+# All visible work happens in client.js (sidebar brand slots, document title,
+# two settings sections); the Host half has nothing to mount or persist.
+- insert:
+    - id: sanya-branding
+      name: '@local/dsh-sanya-branding'

@@ -1,0 +1,6 @@
+{
+  "package": "dsh-client-ui-settings-account",
+  "namespace": "settings.account",
+  "parser": "regex",
+  "en": {}
+}

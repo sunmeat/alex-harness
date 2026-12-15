@@ -1,0 +1,7 @@
+{
+  "package": "@deepseek-ai/dsh-client-ui-layout",
+  "namespace": "shortcuts.layout",
+  "en": {
+    "toggle": "Toggle left sidebar"
+  }
+}

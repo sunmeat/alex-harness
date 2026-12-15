@@ -1,0 +1,5 @@
+{
+  "name": "SanyaGPT Design System",
+  "description": "Five SanyaGPT themes, accent colours and interface appearance settings.",
+  "detail": "Registers five themes on the shipped `ctx.theme` (Sanya Dark, Sanya Light, Midnight, AMOLED, Ocean) and adds an \"SanyaGPT appearance\" settings section: theme, accent, corner radius, density, text size, conversation width and animations.\n\nTheme and accent apply to the whole interface through `theme.register` and `theme.overrideTokens` (an accent always ships values for both palettes). Radius, density, width and text size are published as `--sanya-*` variables and apply to SanyaGPT surfaces: the core draws its own padding in px and does not read these variables.\n\nSettings persist in the browser profile under `dsh.sanya.design.v1`; invalid values are replaced with defaults when read."
+}

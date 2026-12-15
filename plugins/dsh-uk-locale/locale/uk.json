@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "Українська локалізація",
+    "description": "Додає українську мову (uk) до списку мов інтерфейсу та перекладає словники UI DeepSeek Harness.",
+    "detail": "docs/DETAIL.md"
+  }
+}

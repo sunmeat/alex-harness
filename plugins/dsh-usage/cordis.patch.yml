@@ -1,0 +1,7 @@
+# SanyaGPT Usage — Host row.
+# The Host half owns the ledger: it listens to durable session events, prices
+# each settled assistant attempt with the provider's published tariff and keeps
+# the result in one atomic JSON document. No model request is made for this.
+- insert:
+    - id: usage
+      name: '@local/dsh-usage'

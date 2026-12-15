@@ -1,0 +1,6 @@
+# Autonomous agents (Dots) — Host-only bundle.
+# The plugin registers one model-facing `dots` tool and one `/dots` command; runs
+# are delivered by the Host Schedule service, so nothing here needs a browser half.
+- insert:
+    - id: dots
+      name: '@local/dsh-dots'

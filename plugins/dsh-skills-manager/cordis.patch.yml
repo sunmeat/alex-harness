@@ -1,0 +1,9 @@
+# SanyaGPT Skills manager — Host-only bundle row.
+# The Host half owns the filesystem CRUD behind the `skillsAdmin` RPC namespace and
+# deliberately does NOT re-implement the skill registry: files it writes are picked
+# up by the shipped `dsh-skill-filesystem` watcher, so the model catalog and this
+# page always read the same source of truth.
+# The browser half mounts its own descriptors and renders the page in `main[key=skills]`.
+- insert:
+    - id: skills-manager
+      name: '@local/dsh-skills-manager'

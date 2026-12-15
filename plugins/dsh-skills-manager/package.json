@@ -1,0 +1,37 @@
+{
+  "name": "@local/dsh-skills-manager",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "SanyaGPT Skills: керування навичками DSH (створення, редагування, імпорт/експорт SKILL.md)",
+  "exports": {
+    ".": "./index.js",
+    "./client": "./client.js",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg"
+  },
+  "files": [
+    "index.js",
+    "client.js",
+    "bundle.js",
+    "cordis.patch.yml",
+    "locale/*.json",
+    "docs",
+    "icon.svg"
+  ],
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "platform": "web",
+      "immediately": true,
+      "inject": [
+        "@deepseek-ai/dsh-api-remotes"
+      ]
+    }
+  },
+  "scripts": {
+    "test": "node test/selftest.mjs"
+  }
+}

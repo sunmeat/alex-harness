@@ -1,0 +1,8 @@
+{
+  "package": "dsh-client-ui-file-drag",
+  "namespace": "fileDrag",
+  "parser": "eval",
+  "en": {
+    "failed": "Drag failed. Try again."
+  }
+}

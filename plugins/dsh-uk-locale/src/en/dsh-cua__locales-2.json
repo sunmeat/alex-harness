@@ -1,0 +1,10 @@
+{
+  "package": "dsh-cua",
+  "namespace": "cuaPermissions",
+  "parser": "eval",
+  "en": {
+    "question": "Allow agent to control this application via computer use?",
+    "detail": "Manage app permissions for all sessions on the plugin page.",
+    "approve": "Allow for this session"
+  }
+}

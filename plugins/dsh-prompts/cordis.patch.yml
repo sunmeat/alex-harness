@@ -1,0 +1,4 @@
+# DSH bundle manifest — @local/dsh-prompts
+- insert:
+    - id: prompts
+      name: '@local/dsh-prompts'

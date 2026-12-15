@@ -1,0 +1,7 @@
+{
+  "package": "@deepseek-ai/dsh-message-quotes",
+  "namespace": "messageQuotes",
+  "en": {
+    "quote.add": "Quote text"
+  }
+}

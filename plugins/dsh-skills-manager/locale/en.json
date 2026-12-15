@@ -1,0 +1,5 @@
+{
+  "name": "SanyaGPT Skills",
+  "description": "Create, edit, import and export SKILL.md skills in the profile or a project.",
+  "detail": "Manages skill files inside the allowed roots (`<project>/.dsh/skills`, `<project>/.agents/skills`, `~/.dsh/skills`, `~/.agents/skills`). It does not duplicate the skill registry: the written files are picked up by the shipped `dsh-skill-filesystem` provider, so the model catalog, the `/name` gesture and this page read one source of truth.\n\nFeatures: searchable list with scope filter, create and edit with a SKILL.md preview, duplicate, delete, import pasted text, export to a file and to the clipboard. Writes are atomic, paths are containment-checked, and text that looks like a credential is refused without explicit confirmation."
+}

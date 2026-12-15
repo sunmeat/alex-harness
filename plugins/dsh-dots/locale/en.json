@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "Autonomous agents (Dots)",
+    "description": "Named personal agents with their own goal, instructions, memory, workspace, autonomy level, budget and schedule.",
+    "detail": "docs/DETAIL.md"
+  }
+}

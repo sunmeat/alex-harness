@@ -1,0 +1,6 @@
+{
+  "package": "dsh-client-ui-sidebar-documentpreview",
+  "namespace": "sidebarDocumentPreview",
+  "parser": "regex",
+  "en": {}
+}

@@ -1,0 +1,11 @@
+{
+  "command": "Команди",
+  "skill": "Навички",
+  "subagent": "Субагенти",
+  "loading": "Завантаження…",
+  "drill.aria": "Перегляд теки",
+  "drill.hint": "Перегляд теки",
+  "drill.key": "Tab",
+  "crumbs.aria": "Навігація теками",
+  "suggestions.aria": "Пропозиції тригерів"
+}

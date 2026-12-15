@@ -1,0 +1,8 @@
+{
+  "package": "@deepseek-ai/dsh-client-ui-context-menu",
+  "namespace": "contextMenu",
+  "en": {
+    "back": "Back",
+    "failed": "Could not complete the action. Try again."
+  }
+}

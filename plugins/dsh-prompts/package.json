@@ -1,0 +1,29 @@
+{
+  "name": "@local/dsh-prompts",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "SANYA AI: бібліотека промптів, обрані навички та палітра Ctrl+K",
+  "exports": {
+    ".": "./index.js",
+    "./client": "./client.js",
+    "./cordis.patch.yml": "./cordis.patch.yml"
+  },
+  "files": [
+    "index.js",
+    "client.js",
+    "cordis.patch.yml"
+  ],
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "platform": "web",
+      "immediately": true,
+      "inject": [
+        "@deepseek-ai/dsh-api-remotes"
+      ]
+    }
+  }
+}

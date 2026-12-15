@@ -1,0 +1,6 @@
+{
+  "package": "dsh-experimental-auto-review",
+  "namespace": "experimental-auto-review",
+  "parser": "regex",
+  "en": {}
+}

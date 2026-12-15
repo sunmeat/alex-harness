@@ -1,0 +1,7 @@
+# The Ukrainian language pack is a client-only bundle: the browser half owns the
+# language definition and every namespace dictionary. This layer only mounts the
+# package row so the profile knows the bundle; `apply` on the Host side is empty
+# by design (there is nothing model-facing and nothing to persist here).
+- insert:
+    - id: uk-locale
+      name: '@local/dsh-uk-locale'
