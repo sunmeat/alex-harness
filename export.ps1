@@ -2,8 +2,7 @@
 [CmdletBinding()]
 param(
     [string]$DshHome = $(if ($env:DSH_HOME) { $env:DSH_HOME } else { Join-Path $HOME '.dsh' }),
-    [string]$OutputDir = (Join-Path $HOME ("alex-harness-review-" + (Get-Date -Format 'yyyyMMdd-HHmmss'))),
-    [switch]$IncludeSkills
+    [string]$OutputDir = (Join-Path $HOME ("alex-harness-review-" + (Get-Date -Format 'yyyyMMdd-HHmmss')))
 )
 $ErrorActionPreference = 'Stop'
 if (Test-Path -LiteralPath $OutputDir) { throw 'Output directory must not exist.' }
@@ -41,13 +40,8 @@ foreach ($name in $allow) {
         Copy-ReviewTree $from (Join-Path (Join-Path $outFull 'plugins') $name)
     }
 }
-if ($IncludeSkills) {
-    $skills = Join-Path $DshHome 'skills'
-    if (Test-Path -LiteralPath $skills -PathType Container) {
-        Copy-ReviewTree $skills (Join-Path $outFull 'skills')
-    }
-}
 $copied | Set-Content -LiteralPath (Join-Path $outFull 'REVIEW-FILES.txt') -Encoding UTF8
 Write-Host "Review folder: $outFull"
 Write-Warning 'Not sanitized. Review every file for secrets, personal data, licenses, absolute paths, and unsafe defaults. Never upload this directory blindly.'
+Write-Host 'Local skills are intentionally excluded. Use the public repository skills library.'
 Write-Host 'Profile manifests and global patches were intentionally not copied. Review them locally and recreate safe settings manually.'

@@ -5,10 +5,10 @@
 Це інструкція для автора на комп'ютері, де вже працює Alex Harness. Закрийте застосунок звичайним способом, щоб файли не змінювалися під час копіювання. У корені цього репозиторію перегляньте export.ps1 і запустіть:
 
 ```powershell
-powershell -NoProfile -ExecutionPolicy RemoteSigned -File .\export.ps1 -IncludeSkills
+powershell -NoProfile -ExecutionPolicy RemoteSigned -File .\export.ps1
 ```
 
-Скрипт копіює кандидатів із відомих локальних плагінів та, за бажанням, навички до нової папки alex-harness-review-* у домашньому каталозі. Нічого не публікує та не змінює робочий Harness. Це не повний бекап: залежності, двійкові ресурси, приховані файли, junctions, великі файли та деякі назви пропускаються.
+Скрипт копіює кандидатів із відомих локальних плагінів (особисті навички не копіюються) до нової папки alex-harness-review-* у домашньому каталозі. Нічого не публікує та не змінює робочий Harness. Це не повний бекап: залежності, двійкові ресурси, приховані файли, junctions, великі файли та деякі назви пропускаються.
 
 Перед перенесенням до GitHub:
 
@@ -21,7 +21,7 @@ powershell -NoProfile -ExecutionPolicy RemoteSigned -File .\export.ps1 -IncludeS
 
 ## English
 
-On the author's working PC, close Harness normally. Review export.ps1 and run the command above from the repository root. It stages candidate plugin sources and optional skills in a new alex-harness-review-* folder under your home. Nothing is uploaded and the working application is not changed. This is not a complete backup: dependencies, binary assets, junctions, hidden files, large files and some file names are skipped.
+On the author's working PC, close Harness normally. Review export.ps1 and run the command above from the repository root. It stages candidate plugin sources (local skills are deliberately excluded) in a new alex-harness-review-* folder under your home. Nothing is uploaded and the working application is not changed. This is not a complete backup: dependencies, binary assets, junctions, hidden files, large files and some file names are skipped.
 
 Before publishing: manually review every file for personal names, private URLs, student data, credentials, local paths, balances, history and private agent tasks; verify third-party rights. Inspect the desktop profile package.json and cordis.patch.yml and global patch locally, and recreate only reviewed portable UI options and required registrations. Never publish raw profile files or unsafe permission defaults. Verify all package entry points, keep incomplete modules inactive, and retain the known branding, skill-export and balance-widget fixes. Run a secret scanner such as Gitleaks as an additional check. Test the reviewed plugins in an isolated clean installation/profile. The upstream CLI supports dsh plugin --profile desktop add ./path-to-package; use a separate test profile, review dependencies and bundle patches, and do not modify app.asar. Publish only approved files in a separate commit after testing.
 

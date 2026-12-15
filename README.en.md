@@ -31,7 +31,7 @@ The script installs published skills to $DSH_HOME/skills (default ~/.dsh/skills)
 
 ## Contents
 
-- [Skills catalog](skills/README.md): newly written public versions of general workflows.
+- [Skills catalog](skills/README.md): 12 bilingual engineering skills covering architecture, frontend, backend, databases, mobile apps, security, testing, performance, refactoring and DevOps. The author's private skills are excluded.
 - [Planned plugins](plugins/README.md).
 - [Maintainer export guide](docs/export.md).
 - [Security](SECURITY.md).
