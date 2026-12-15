@@ -8,6 +8,8 @@ An independent collection of extensions and skills for DeepSeek Harness Desktop 
 
 ## Installation
 
+**[Step-by-step Windows guide for beginners (no Git needed)](docs/install-windows.en.md)**
+
 1. Download [DeepSeek Harness](https://github.com/deepseek-ai/deepseek-harness/releases) from the official source. The planned plugin target is 0.3.0-rc.2; skills use the standard SKILL.md format.
 2. Launch it once, configure your own provider and API key, then close it.
 3. Install [Git for Windows](https://git-scm.com/download/win), or download and extract this repository using Code → Download ZIP.

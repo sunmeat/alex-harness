@@ -8,6 +8,8 @@
 
 ## Встановлення
 
+**[Покрокова інструкція для початківців (Windows, без Git)](docs/install-windows.uk.md)**
+
 1. Завантажте [DeepSeek Harness](https://github.com/deepseek-ai/deepseek-harness/releases) з офіційного джерела. Цільова версія для майбутніх плагінів — 0.3.0-rc.2. Навички використовують стандартний формат SKILL.md.
 2. Запустіть застосунок один раз, налаштуйте власного провайдера та ключ API, після чого закрийте його.
 3. Встановіть [Git for Windows](https://git-scm.com/download/win) або завантажте ZIP цього репозиторію через Code → Download ZIP і розпакуйте його.
